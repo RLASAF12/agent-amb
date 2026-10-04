@@ -1,3 +1,5 @@
+> **Archived.** This repo moved to [RLASAF12/agent-guardrails](https://github.com/RLASAF12/agent-guardrails/tree/main/agent-amb) (folder `agent-amb/`, full history preserved). Archived 2026-10-04.
+
 # AgentAmb — Instruction Ambiguity Expander
 
 > Paste any instruction you would give an AI agent. See every interpretation it might take — including the ones that delete your database.
